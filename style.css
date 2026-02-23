@@ -1,0 +1,46 @@
+body{
+    text-align: center;
+    background-color: cornflowerblue;
+}
+.Box{
+    background-color: #d0e0e3;
+    justify-content: center;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(200, 8, 222 ,2)
+    
+}
+.delete{
+    margin: 5px;
+    border-radius: 10px;
+    
+}
+.input{
+    border-radius: 10px;
+}
+.delete:hover{
+    background-color: red;
+    opacity: 1;
+    transform: scale(1.1);
+    
+}
+#inp:hover{
+    background-color: green;
+    opacity: 1;
+    transform: scale(1.1);
+}
+#inp1:hover{
+    opacity: 1;
+    transform:scale(1.1) ;
+
+}
+h1::after{
+    content: "\1F60A";
+}
+h1::before{
+    content: "\1F60A";
+    
+}
+
+
